@@ -1,0 +1,9 @@
+# Copy to terraform.tfvars to change regions, CIDRs or IPs.
+# Keys must stay spoke1, spoke2, spoke3. CIDRs must not overlap.
+hub_region = "ap-southeast-1"
+
+spokes = {
+  spoke1 = { region = "ap-southeast-1", cidr = "10.10.0.0/16",   subnet_cidr = "10.10.1.0/24",   az = "ap-southeast-1a", instance_ip = "10.10.1.201" }
+  spoke2 = { region = "ap-northeast-1", cidr = "172.16.0.0/16",  subnet_cidr = "172.16.1.0/24",  az = "ap-northeast-1a", instance_ip = "172.16.1.201" }
+  spoke3 = { region = "eu-west-1",      cidr = "192.168.0.0/16", subnet_cidr = "192.168.1.0/24", az = "eu-west-1a",      instance_ip = "192.168.1.201" }
+}
